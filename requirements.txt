@@ -1,0 +1,16 @@
+# Core framework dependencies
+pydantic>=2.0
+pyyaml>=6.0
+jsonschema>=4.0
+
+# UI
+streamlit>=1.40
+
+# LLM providers (used by code_samples/model_invoker.py)
+openai>=1.0          # Azure OpenAI client
+
+# Data handling (CSV input in batch runner)
+pandas>=2.0
+
+# Tests only
+pytest>=7.0
